@@ -4,7 +4,7 @@
 
 💬 _Sobre Mim_ 
 
-Desevolvedor Python e Shell | Formado em redes atualmente estudando serviços da AWS.
+Analita de T.I | Formado em redes atualmente estudando serviços no geral.
 
 
 ![GustavoOfSmach GitHub stats](https://github-readme-stats.vercel.app/api?username=gustavoofsmach&rank_icon=github&theme=transparent) 
